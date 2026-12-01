@@ -1,0 +1,186 @@
+# News items shown on the home page, newest first.
+# `text` is markdown, e.g. [link text](https://example.com).
+
+- date: "12/2026"
+  text: >-
+    Chen is invited to give a talk at the [BMVA Computer Vision Summer School 2027](https://cvss.bmva.org/)! See you in Aberdeen next summer!
+- date: "09/2026"
+  text: >-
+    Chen was invited to give a keynote at STACOM 2026. Check out the [LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7512841146323275776/) for more details!
+- date: "09/2026"
+  text: >-
+    One paper on benchmarking LLM agents for ICU got accepted at NeurIPS 2026. Please check out the [project page](https://chengzhi-leo.github.io/RealICU-Bench/) for more details!
+- date: "08/2026"
+  text: >-
+    Congratulations to Tanay Patel on the acceptance of his abstract paper at AIiH 2026! This work is derived from his undergraduate dissertation project. Check out the [abstract](https://zenodo.org/records/21922076) for more details!
+- date: "08/2026"
+  text: >-
+    Congratulations to Zhengxuan Song for his paper got accepted at CARE 2026, MICCAI 2026!
+- date: "05/2026"
+  text: >-
+    Congratulations to Dr. Farheen Ramzan, passing her PhD viva with minor correction!
+- date: "05/2026"
+  text: >-
+    Our paper on Red Teaming for Medical LLMs is accepted at [Nature Health](https://www.nature.com/naturehealth/)! Congratulations to Dr. Jiazhen Pan!
+- date: "05/2026"
+  text: >-
+    Our ACL paper on speech representation learning is selected to give an ORAL presentation at [ACL 2026](https://2026.aclweb.org/)! Congratulations to Wenjie Peng!
+- date: "05/2026"
+  text: >-
+    One abstract on the topic of ECG for risk prediction is accepted at [VPH conference 2026](https://vph-conference.org/)! Congratulations to Xuelong An!
+- date: "05/2026"
+  text: >-
+    One abstract on the topic of ECG for risk prediction is accepted at [ESC congress 2026](https://www.escardio.org/events/congresses/esc-congress/)! Congratulations to Xuelong An!
+- date: "05/2026"
+  text: >-
+    One paper on the topic of adversarial robustness is accepted at [The International Conference on Machine Learning (ICML) 2026](https://icml.cc/)!
+- date: "05/2026"
+  text: >-
+    Chen is invited to give a keynote at the [17th STACOM workshop, MICCAI 2026, Strasbourg， France](https://stacom.github.io/stacom2026/)!
+- date: "04/2026"
+  text: >-
+    One paper focuses on speech representation learning got accepted at [ACL 2026 (main conference)](https://2026.aclweb.org/). Congratulations to Wenjie Peng!
+- date: "04/2026"
+  text: >-
+    Chen is invited to join the panel discussion "Shaping Careers in the Age of AI: Voices, Paths, and Perspectives" at [Diversity Lunch](https://biomedicalimaging.org/2026/diversity-lunch/), ISBI 2026 on 10th April, 2026.
+- date: "04/2026"
+  text: >-
+    Chen is invited to give a talk at the ISBI workshop "Exploring Foundation Models in Medical Image Analysis: Applications, Challenges, and Uncertainties" on 10th April, 2026.
+- date: "03/2026"
+  text: >-
+    Our paper on ECG-informed scar segmentation from cardiac LGE images has been selected to give an oral presentation at [International Symposium on Biomedical Imaging 2026 (ISBI 2026)](https://biomedicalimaging.org/2026/) in London, UK! Congrats to Farheen! Check out [our paper](https://arxiv.org/abs/2511.14702) for more details!
+- date: "02/2026"
+  text: >-
+    We are organizing a Special Session: Multimodal Generative AI in Healthcare at AIiH (2026), Imperial College London, UK (26 August-28 August, 2026) [link](https://aiih.cc/special-session-multimodal-generative-ai-in-healthcare/).
+- date: "02/2026"
+  text: >-
+    We are organizing an ELLIS Summer School focusing on Machine Learning for Healthcare and Biology in Manchester, UK (July 7-9, 2026) [link](https://www.ellismcr.org/summerschool).
+- date: "01/2026"
+  text: >-
+    One paper is accepted at [International Symposium on Biomedical Imaging 2026 (ISBI 2026)](https://biomedicalimaging.org/2026/) in London, UK! Congrats to Farheen!
+- date: "12/2025"
+  text: >-
+    Chen is invited to serve as an Area Chair for [IJCAI 2026](https://2026.ijcai.org/)
+- date: "12/2025"
+  text: >-
+    Chen is invited to give a talk at King's College London, London, UK
+- date: "10/2025"
+  text: >-
+    Our article "Towards deployment-centric multimodal AI beyond vision and language" was published in [Nature Machine Intelligence!](https://www.nature.com/articles/s42256-025-01116-5)
+- date: "10/2025"
+  text: >-
+    Chen joined the ELLIS-Manchester Unit! See [\[LinkedIn Post\]](https://www.linkedin.com/posts/ai-fun-mcr_ellis-manchester-are-pleased-to-announce-activity-7384207733933379584-lOjn?utm_source=share&utm_medium=member_desktop&rcm=ACoAABMrpYEBx4ynLOoHkB2a61l3H1Mrm2M4Ui0)
+- date: "10/2025"
+  text: >-
+    Chen visited Univerity of Toronto, University of Alberta, and University of Calgary and gave three invited talks on multi-modal learning in Canada this Autumn!
+- date: "9/2025"
+  text: >-
+    Chen and Farheen gave two talks on two works, focusing on multi-modal AI for cardiac scar projects in the third UK multi-modal AI workshop in the Barbican Center, London
+- date: "09/2025"
+  text: >-
+    We received the *Best Paper Award* at the International Conference on Artificial Intelligence in Healthcare (AIiH 2025) in Cambridge, UK! Congrats to Farheen! Check out the [website](https://aiih.cc/awards-2025/) and our [paper](https://arxiv.org/pdf/2506.15549) for details.
+- date: "07/2025"
+  text: >-
+    Invited to join the Program Committee for [AAAI-26](https://aaai.org/conference/aaai/aaai-26/).
+- date: "06/2025"
+  text: >-
+    One paper tackling the missing modality issue for trustworthy multi-modal machine learning systems has been accepted by [ICCV 2025](https://iccv.thecvf.com/) (acceptance rate 24%), which will be held in Honolulu, Hawai'i, US! Congrats to Sijie! Paper: [SimMLM: A Simple Framework for Multi-modal Learning with Missing Modality](https://arxiv.org/abs/2507.19264)
+- date: "05/2025"
+  text: >-
+    One paper is accepted as a full paper to be presented at [International Conference on Artificial Intelligence in Healthcare (AIiH 2025)](https://aiih.cc/) in Cambridge, UK! Congrats to Farheen!
+- date: "05/2025"
+  text: >-
+    I will be giving a talk at the [Insigneo Showcase 2025](https://www.sheffield.ac.uk/insigneo/overview/events/insigneo-showcase-2025) on 4 July, 2025 at the Wave, Sheffield.
+- date: "05/2025"
+  text: >-
+    Two papers got early accepted at [MICCAI 2025](https://conferences.miccai.org/2025/en/) among the top 9% of 3667 submissions!
+- date: "03/2025"
+  text: >-
+    Invited to give a lecture at [2025 Summer School on Machine Learning for Healthcare and Biology](https://www.ellismcr.org/ss2025) at The University of Manchester, June 2025, Manchester, UK!
+- date: "01/2025"
+  text: >-
+    I will be co-organizing the special session on ["Multimodal Generative AI in Healthcare"](https://aiih.cc/mmgenaihealth/) in the second International Conference on Artificial Intelligence in Healthcare (AIiH 2025), Sep. 2025, Cambridge, UK!
+- date: "01/2025"
+  text: >-
+    Invited to be an Area Chair for MICCAI 2025.
+- date: "12/2024"
+  text: >-
+    Invited to give a seminar at The Chinese University of Hong Kong (CUHK) and the University of Hong Kong (HKU).
+- date: "07/11/2024"
+  text: >-
+    Invited to give a talk at Queen Mary University of London.
+- date: "10/2024"
+  text: >-
+    Joined the [European Laboratory for Learning and Intelligent Systems (ELLIS) Society](https://ellis.eu/) as ELLIS scholar!
+- date: "22/10/2024"
+  text: >-
+    Dr Chen is invited to present our most recent work: [Large Language Model-informed ECG Dual Attention Network for Heart Failure Risk Prediction](https://arxiv.org/abs/2403.10581) at [Healthy Lifespan Institute (HELSI) Annual Meeting, 2024](https://sites.google.com/sheffield.ac.uk/helsi-annual-meeting-24/home)
+- date: "10/10/2024"
+  text: >-
+    We will be organizing [MICCAI Workshop on Advancing Data Solutions in Medical Imaging AI](https://adsmi-miccai.github.io/) in Marrakesh, Morocco!
+- date: "10/2024"
+  text: >-
+    The paper:[Whole Heart 3D+T Representation Learning Through Sparse 2D Cardiac MR Images](https://arxiv.org/abs/2406.00329) is selected to give an oral presentation at MICCAI 2024! Congrats to Yundi Zhang!
+- date: "20/09/2024"
+  text: >-
+    Invited to give a talk at the British Society of Cardiovascular Imaging and British Society of Cardiovascular Computed Tomography (BSCI/BSCCT) Annual Scientific Meeting.
+- date: "18/09/2024"
+  text: >-
+    Invited to give a talk at University College London.
+- date: "15/07/2024"
+  text: >-
+    Invited to give a seminar at Technical University of Munich (TUM) and Helmholtz Munich.
+- date: "21/06/2024"
+  text: >-
+    One article was accepted by IEEE trans on Big Data.
+- date: "19/06/2024"
+  text: >-
+    Invited to give a seminar at University of Birmingham.
+- date: "14/06/2024"
+  text: >-
+    One work was accepted and will present at ELLIS Robust LLMs Workshop, University of Oxford, (July 29-July 30, 2024). [](https://sites.google.com/view/robustml2024/home?authuser=0)
+- date: "11/06/2024"
+  text: >-
+    One paper got accepted at [COMPUTING IN CARDIOLOGY (CINC) 2024](https://cinc.org/)
+- date: "03/06/2024"
+  text: >-
+    I am going to give a talk at CAMCA AIxMedicine, Massachusetts General Hospital and Harvard Medical School.
+- date: "14/05/2024"
+  text: >-
+    Two papers got early accepted by MICCAI 2024!
+- date: "28/04/2024"
+  text: >-
+    One paper got accepted by CVPR 2024 Workshop DCA in MI (Data Curation and Augmentation in Medical Imaging). [\[More\]](https://dca-in-mi.github.io/)
+- date: "24/04/2024"
+  text: >-
+    Invited to give a talk at BMVA symposium on "Trustworthy Multimodal Learning with Foundation Models: Bridging the Gap between AI Research and Real World Applications", British Computer Society (BCS), London. [\[More\]](https://www.bmva.org/meetings/24-04-24-Multimodal%20Learning.html)
+- date: "05/04/2024"
+  text: >-
+    Invited as a lead panelist on the MICCAI student webinar: A Panel Discussion on the Trips & Tips of MICCAI Review, Rebuttal, Challenge, and Workshop! [\[More\]](https://youtube.com/playlist?list=PLc4GZu166CDWP3Al45qWGEYHsjDk3CJDq)
+- date: "03/2024"
+  text: >-
+    Invited to present our MaxStyle work at AI UK 2024, ECR connect. [\[More\]](https://ai-uk.turing.ac.uk/)
+- date: "03/2024"
+  text: >-
+    Happy to announce that a Joint Workshop on Advancing Data Solutions in Medical Imaging AI (ADSMI)x The 4th Workshop on Data Augmentation, Labeling, and Imperfections (DALI) will be held in MICCAI 2024.
+- date: "01/02/2024"
+  text: >-
+    I am invited to be the area chair (AC) for MICCAI 2024!
+- date: "12/01/2024"
+  text: >-
+    One article was accepted by IEEE TMI on synthetic data generation for retinal vessel segmentation. Congrats to Linus Kreitner!
+- date: "06/11/2023"
+  text: >-
+    Joined the Department of Computer Science at Uni of Sheffield as a Lecturer/Assistant Professor in Computer Vision
+- date: "12/10/2023"
+  text: >-
+    Received IEEE TMI Gold-level Distinguished Reviewer Award (2022-2023)!
+- date: "19/07/2023"
+  text: >-
+    Received one of the top 12 Outstanding Reviewer awards in MICCAI 2023!
+- date: "19/07/2023"
+  text: >-
+    One paper working on efficient, effective vision language pre-training (M-Flag) got accepted to MICCAI 2023. Congrats to Che LIU!
+- date: "17/05/2023"
+  text: >-
+    Invited to give a talk at NCT Data Science Seminar 2023 at the German Cancer Research Center (DKFZ)

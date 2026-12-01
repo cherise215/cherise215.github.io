@@ -1,0 +1,10 @@
+<section class="panel">
+<div class="news-container">
+{% for item in site.data.news %}
+<div class="news-item">
+  <div class="date">{{ item.date }}</div>
+  <div class="p">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+</div>
+{% endfor %}
+</div>
+</section>
