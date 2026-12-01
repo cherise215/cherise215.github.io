@@ -71,6 +71,10 @@ News
 <section class="panel">
 <div class="news-container">
 <div class="news-item">
+  <div class="date">12/2026</div>
+    <div class="p">Chen is invited to give a talk at the <a href="https://cvss.bmva.org/">BMVA Computer Vision Summer School 2027</a>! See you in Aberdeen next summer!</div>
+</div>
+<div class="news-item">
   <div class="date">09/2026</div>
     <div class="p">Chen was invited to give a keynote at STACOM 2026. Check out the <a href="https://www.linkedin.com/feed/update/urn:li:activity:7512841146323275776/">LinkedIn Post</a> for more details! </div>
 </div>
